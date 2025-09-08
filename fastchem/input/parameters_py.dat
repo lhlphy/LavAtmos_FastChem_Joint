@@ -1,0 +1,17 @@
+#element abundance file   
+../fastchem/input/element_abundances/rock_vapor_0.6.dat
+
+#species data files    
+../fastchem/input/logK/logK_wo_ions.dat ../fastchem/input/logK/logK_condensates_clear2.dat
+
+#accuracy of chemistry iteration
+1.0e-6
+
+#accuracy of element conservation
+5.0e-4
+
+#max number of chemistry iterations 
+1000000  
+
+#max number internal solver iterations
+40000

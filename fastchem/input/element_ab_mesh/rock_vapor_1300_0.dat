@@ -1,0 +1,30 @@
+#rock vapor element abundances based on LavAtmos
+#P_surf=1.0000655236203883e-05
+e-  0.00
+Al  0.35
+Ar  0.00
+C   0.00
+Ca  0.80
+Cl  0.00
+Co  0.00
+Cr  0.00
+Cu  0.00
+F   0.00
+Fe  10.22
+Ge  0.00
+H   12.00
+He  0.00
+K   7.73
+Mg  5.13
+Mn  0.00
+N   0.00
+Na  10.02
+Ne  0.00
+Ni  0.00
+O   18.30
+P   0.00
+S   0.00
+Si  7.92
+Ti  6.13
+V   0.00
+Zn  0.00
